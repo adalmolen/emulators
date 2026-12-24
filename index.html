@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three vintage computers in Rust</title>
+<meta name="description" content="Free emulators of a Philips P3230, a Macintosh IIci and a 486 tower PC for macOS, Windows and Linux. Written from scratch in Rust.">
+<meta property="og:title" content="Three vintage computers in Rust">
+<meta property="og:description" content="A 286 from 1988, a colour Mac from 1989 and a 486 tower, for macOS, Windows and Linux.">
+<meta property="og:image" content="https://github.com/adalmolen/emulators.github.io/raw/main/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <nav aria-label="Main">
+    <a href="#p3230">P3230</a>
+    <a href="#macm68k">MacM68K</a>
+    <a href="#pc5x86">PC-5x86</a>
+    <a href="#start">First start</a>
+  </nav>
+  <div class="intro">
+    <h1>Three vintage computers, rebuilt in Rust</h1>
+    <p>A 286, a colour Mac and a 486, each as an app for macOS, Windows and Linux. Every processor, video card and sound chip in them is written from scratch. They are free and open source.</p>
+  </div>
+  <ul class="shelf">
+    <li><a href="#p3230"><img src="img/p3230.webp" width="1286" height="1080" alt="The Philips P3230 with Space Quest III on its monitor"><strong>1988</strong><span>Philips P3230</span></a></li>
+    <li><a href="#macm68k"><img src="img/macm68k.webp" width="640" height="480" alt="Space Quest III in a window on a pink Mac desktop"><strong>1989</strong><span>MacM68K</span></a></li>
+    <li><a href="#pc5x86"><img src="img/pc5x86.webp" width="1504" height="1046" alt="The PC-5x86 tower and monitor with Windows 95"><strong>Mid-1990s</strong><span>PC-5x86</span></a></li>
+  </ul>
+</header>
+
+<main>
+
+<section id="p3230" class="machine" data-repo="P3230" data-file="p3230">
+  <div class="text">
+    <h2>Philips P3230</h2>
+    <p class="lead">A 286 office PC from 1988, with its colour monitor, humming fan and diskette drives that you hear stepping.</p>
+    <dl>
+      <div><dt>Processor</dt><dd>Intel 80286, 10 MHz</dd></div>
+      <div><dt>Memory</dt><dd>1 MB</dd></div>
+      <div><dt>Picture</dt><dd>ATI EGA Wonder, 16 colours</dd></div>
+      <div><dt>Sound</dt><dd>Sound Blaster Pro 2 and PC speaker</dd></div>
+      <div><dt>Disks</dt><dd>40 MB hard disk, 5¼" and 3½" drives</dd></div>
+      <div><dt>You bring</dt><dd>MS-DOS 6.22 diskette images</dd></div>
+    </dl>
+    <div class="get"></div>
+    <p class="more"><a href="https://github.com/adalmolen/P3230">Manual and source code</a> <a href="https://www.youtube.com/watch?v=Ezau5h-Y6cU">Watch the video</a></p>
+  </div>
+  <div class="shots">
+    <img src="img/p3230.webp" width="1286" height="1080" alt="Beige Philips monitor on a desktop PC, showing the escape pod in Space Quest III" loading="lazy">
+    <img src="img/p3230-ship.webp" width="906" height="700" alt="Space Quest III with the words climb out typed in the input box" loading="lazy">
+    <img src="img/p3230-inventory.webp" width="906" height="700" alt="Space Quest III showing the inventory with a glowing gem" loading="lazy">
+  </div>
+</section>
+
+<section id="macm68k" class="machine flip" data-repo="MacM68K" data-file="macm68k">
+  <div class="text">
+    <h2>MacM68K</h2>
+    <p class="lead">A Macintosh IIci from 1989 that starts your own Mac OS in colour, for the games and programs of the 68k years.</p>
+    <dl>
+      <div><dt>Processor</dt><dd>Motorola 68030 with 68882, 25 MHz</dd></div>
+      <div><dt>Memory</dt><dd>32 MB</dd></div>
+      <div><dt>Picture</dt><dd>640x480 in 256 colours, or a video card up to 1152x870 in millions of colours</dd></div>
+      <div><dt>Sound</dt><dd>Apple Sound Chip</dd></div>
+      <div><dt>Disks</dt><dd>Hard disk images and two disk drives</dd></div>
+      <div><dt>You bring</dt><dd>A Macintosh IIci ROM file and a disk image with System 7</dd></div>
+    </dl>
+    <div class="get"></div>
+    <p class="more"><a href="https://github.com/adalmolen/MacM68K">Manual and source code</a></p>
+  </div>
+  <div class="shots">
+    <img src="img/macm68k.webp" width="640" height="480" alt="Space Quest III for the Mac in 16 colours, in its own window" loading="lazy">
+    <img src="img/macm68k-title.webp" width="640" height="480" alt="Title screen of Space Quest III on the Mac" loading="lazy">
+    <img src="img/macm68k-desktop.webp" width="1024" height="768" alt="System 7.5 at 1024x768 with the Control Panels window open" loading="lazy">
+  </div>
+</section>
+
+<section id="pc5x86" class="machine" data-repo="pc5x86" data-file="pc5x86">
+  <div class="text">
+    <h2>PC-5x86</h2>
+    <p class="lead">The tower PC you wanted in the mid-1990s: a red MHz display, a 17" monitor, a CD-ROM drive and even a network card.</p>
+    <dl>
+      <div><dt>Processor</dt><dd>AMD Am5x86, 133 MHz</dd></div>
+      <div><dt>Memory</dt><dd>8 MB, adjustable from 2 to 64 MB</dd></div>
+      <div><dt>Picture</dt><dd>S3 Trio64, up to 1024x768 in 16.7 million colours</dd></div>
+      <div><dt>Sound</dt><dd>Sound Blaster 16</dd></div>
+      <div><dt>Disks</dt><dd>512 MB hard disk, 3½" drive, 4x CD-ROM</dd></div>
+      <div><dt>You bring</dt><dd>MS-DOS 6.22, and Windows 3.11 or 95 if you like</dd></div>
+    </dl>
+    <div class="get"></div>
+    <p class="more"><a href="https://github.com/adalmolen/pc5x86">Manual and source code</a></p>
+  </div>
+  <div class="shots">
+    <img src="img/pc5x86.webp" width="1504" height="1046" alt="Beige monitor and tower on a desk, showing the Windows 95 welcome screen" loading="lazy">
+  </div>
+</section>
+
+<section id="start" class="start">
+  <h2>The first start</h2>
+  <p>There is nothing to install. The apps are not registered with Apple or Microsoft, so your computer asks for a confirmation once.</p>
+  <div class="steps">
+    <div><h3>macOS</h3><p>Unzip and drag the app to Applications. Right-click it, choose <b>Open</b>, then <b>Open</b> again. If that does not work, go to System Settings, Privacy &amp; Security, and click <b>Open Anyway</b>.</p><p>For Apple Silicon and Intel, macOS 11 or newer.</p></div>
+    <div><h3>Windows</h3><p>Unzip and double-click the program. If SmartScreen shows a warning, click <b>More info</b> and then <b>Run anyway</b>.</p><p>For 64-bit Windows 10 and 11.</p></div>
+    <div><h3>Linux</h3><p>Unpack the archive and run the program in it. It works with X11 and Wayland, and uses ALSA for sound.</p><p>For x86_64 and ARM64, distributions from about 2014 onwards.</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>The emulators come without system software, ROM files or games. You use your own copies.</p>
+  <p>Made by <a href="https://github.com/adalmolen">adalmolen</a> with the help of Claude. Licensed under GPL-3.0. The games and systems in the pictures and all brand names belong to their owners, who have no connection with these projects.</p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
