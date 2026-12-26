@@ -26,7 +26,7 @@ p { margin: 0; text-wrap: pretty; }
 
 .top, .machine, .start, footer { padding-inline: max(5vw, 16px, (100vw - 1320px) / 2); }
 
-/* The desk with the three machines */
+/* The desk with the five machines */
 .top { color: #f0ece0; padding-top: 12px; }
 nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
 nav a { padding: 10px 0; font-weight: 600; text-decoration: none; }
@@ -41,19 +41,19 @@ nav a:hover { text-decoration: underline; }
 .intro p { max-width: 60ch; }
 .shelf {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(10px, 1.6vw, 24px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(10px, 1.4vw, 20px);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .shelf a { display: block; padding-bottom: 28px; text-decoration: none; }
 .shelf img { width: 100%; aspect-ratio: 1.43; object-fit: cover; margin-bottom: 14px; }
-.shelf li:not(:last-child) img { object-position: 50% 0; }
-.shelf strong { display: block; font-size: clamp(20px, 2.4vw, 32px); font-weight: 800; font-stretch: 115%; line-height: 1.1; }
+.shelf li:nth-child(-n+2) img, .shelf li:nth-child(4) img { object-position: 50% 0; }
+.shelf strong { display: block; font-size: clamp(20px, 1.9vw, 26px); font-weight: 800; font-stretch: 115%; line-height: 1.1; }
 .shelf a:hover span { text-decoration: underline; }
 
-/* One band for each machine: EGA blue, Mac grey and Windows 95 teal */
+/* One band for each machine: EGA blue, Mac grey, Windows 95 teal, Warp blue and BeOS yellow */
 .machine {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -64,6 +64,8 @@ nav a:hover { text-decoration: underline; }
 #p3230 { background: #0a14a8; color: #fff; --button: #ffff55; --on-button: #0a0a3c; }
 #macm68k { background: #e2e2e2; color: #161513; --button: #c41c72; --on-button: #fff; }
 #pc5x86 { background: #006b6b; color: #fff; --button: #fff; --on-button: #003838; }
+#warppc { background: #34557f; color: #fff; --button: #fff; --on-button: #16294a; }
+#pcmmx { background: #ffcb00; color: #161513; --button: #1f4f8a; --on-button: #fff; }
 .flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .flip .text { order: 2; }
 
@@ -87,6 +89,9 @@ dd { margin: 0; }
 .shots img:first-child { grid-column: 1 / -1; }
 .shots img:not(:first-child) { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0; }
 
+/* A second picture without a third gets the full width */
+.shots img:nth-child(2):last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+
 /* The beige of the cases */
 .start { background: #d8d2c1; padding-block: clamp(48px, 5vw, 80px); }
 .start > p { margin-top: 14px; max-width: 62ch; }
@@ -100,6 +105,10 @@ footer p + p { margin-top: 10px; }
 @media (max-width: 860px) {
   .intro, .machine { grid-template-columns: minmax(0, 1fr); }
   .flip .text { order: 0; }
+  /* Three machines on the first row, two on the second */
+  .shelf { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .shelf li { grid-column: span 2; }
+  .shelf li:nth-child(n+4) { grid-column: span 3; }
   .steps { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 520px) {

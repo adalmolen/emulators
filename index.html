@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Three vintage computers in Rust</title>
-<meta name="description" content="Free emulators of a Philips P3230, a Macintosh IIci and a 486 tower PC for macOS, Windows and Linux. Written from scratch in Rust.">
-<meta property="og:title" content="Three vintage computers in Rust">
-<meta property="og:description" content="A 286 from 1988, a colour Mac from 1989 and a 486 tower, for macOS, Windows and Linux.">
-<meta property="og:image" content="https://github.com/adalmolen/emulators.github.io/raw/main/img/share.jpg">
+<title>Five vintage computers in Rust</title>
+<meta name="description" content="Free emulators of a Philips P3230, a Macintosh IIci, two 486 PCs and a Pentium MMX PC for macOS, Windows and Linux. Written from scratch in Rust.">
+<meta property="og:title" content="Five vintage computers in Rust">
+<meta property="og:description" content="A 286, a colour Mac, a 486, an OS/2 Warp PC and a Pentium MMX for BeOS, for macOS, Windows and Linux.">
+<meta property="og:image" content="https://adalmolen.github.io/emulators/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,16 +20,20 @@
     <a href="#p3230">P3230</a>
     <a href="#macm68k">MacM68K</a>
     <a href="#pc5x86">PC-5x86</a>
+    <a href="#warppc">Warp-PC</a>
+    <a href="#pcmmx">PC-MMX</a>
     <a href="#start">First start</a>
   </nav>
   <div class="intro">
-    <h1>Three vintage computers, rebuilt in Rust</h1>
-    <p>A 286, a colour Mac and a 486, each as an app for macOS, Windows and Linux. Every processor, video card and sound chip in them is written from scratch. They are free and open source.</p>
+    <h1>Five vintage computers, rebuilt in Rust</h1>
+    <p>A 286, a colour Mac, two 486 PCs and a Pentium MMX, each as an app for macOS, Windows and Linux. Every processor, video card and sound chip in them is written from scratch. They are free and open source.</p>
   </div>
   <ul class="shelf">
     <li><a href="#p3230"><img src="img/p3230.webp" width="1286" height="1080" alt="The Philips P3230 with Space Quest III on its monitor"><strong>1988</strong><span>Philips P3230</span></a></li>
     <li><a href="#macm68k"><img src="img/macm68k.webp" width="640" height="480" alt="Space Quest III in a window on a pink Mac desktop"><strong>1989</strong><span>MacM68K</span></a></li>
     <li><a href="#pc5x86"><img src="img/pc5x86.webp" width="1504" height="1046" alt="The PC-5x86 tower and monitor with Windows 95"><strong>Mid-1990s</strong><span>PC-5x86</span></a></li>
+    <li><a href="#warppc"><img src="img/warppc.webp" width="640" height="480" alt="The OS/2 Warp desktop on the Warp-PC"><strong>Mid-1990s</strong><span>Warp-PC</span></a></li>
+    <li><a href="#pcmmx"><img src="img/pcmmx.webp" width="1504" height="1046" alt="The PC-MMX tower and monitor with BeOS"><strong>1997</strong><span>PC-MMX</span></a></li>
   </ul>
 </header>
 
@@ -96,6 +100,49 @@
   </div>
   <div class="shots">
     <img src="img/pc5x86.webp" width="1504" height="1046" alt="Beige monitor and tower on a desk, showing the Windows 95 welcome screen" loading="lazy">
+  </div>
+</section>
+
+<section id="warppc" class="machine flip" data-repo="os2warpemu" data-file="warppc">
+  <div class="text">
+    <h2>Warp-PC</h2>
+    <p class="lead">A 486 tower made to run IBM OS/2 Warp 4, with room for DOS and Windows programs next to it.</p>
+    <dl>
+      <div><dt>Processor</dt><dd>AMD Am5x86, 133 MHz</dd></div>
+      <div><dt>Memory</dt><dd>64 MB, adjustable from 16 to 256 MB</dd></div>
+      <div><dt>Picture</dt><dd>S3 Trio64, up to 1024x768 in 16.7 million colours</dd></div>
+      <div><dt>Sound</dt><dd>Sound Blaster 16</dd></div>
+      <div><dt>Disks</dt><dd>2 GB hard disk, 3½" drive, 4x CD-ROM</dd></div>
+      <div><dt>You bring</dt><dd>CD images of OS/2 Warp 4 (tested with version 4.52)</dd></div>
+    </dl>
+    <div class="get"></div>
+    <p class="more"><a href="https://github.com/adalmolen/os2warpemu">Manual and source code</a></p>
+  </div>
+  <div class="shots">
+    <img src="img/warppc.webp" width="640" height="480" alt="The OS/2 Warp desktop with its logo, icons and task bar" loading="lazy">
+    <img src="img/warppc-win-os2.webp" width="1024" height="768" alt="Windows Program Manager running in a window on the OS/2 desktop" loading="lazy">
+    <img src="img/warppc-netscape.webp" width="640" height="480" alt="Netscape Communicator on OS/2 showing a page loaded over the network" loading="lazy">
+  </div>
+</section>
+
+<section id="pcmmx" class="machine" data-repo="PentiumMMX" data-file="pcmmx">
+  <div class="text">
+    <h2>PC-MMX</h2>
+    <p class="lead">A Pentium MMX tower from 1997, made to run BeOS 5, with a network card that takes you online.</p>
+    <dl>
+      <div><dt>Processor</dt><dd>Intel Pentium MMX, 200 MHz</dd></div>
+      <div><dt>Memory</dt><dd>64 MB, adjustable from 16 to 256 MB</dd></div>
+      <div><dt>Picture</dt><dd>S3 ViRGE, BeOS at 1024x768 in 65,536 colours</dd></div>
+      <div><dt>Sound</dt><dd>Sound Blaster 16</dd></div>
+      <div><dt>Disks</dt><dd>2 GB hard disk, 3½" drive, CD-ROM</dd></div>
+      <div><dt>You bring</dt><dd>A CD image of BeOS 5 (tested with BeOS 5 Professional)</dd></div>
+    </dl>
+    <div class="get"></div>
+    <p class="more"><a href="https://github.com/adalmolen/PentiumMMX">Manual and source code</a></p>
+  </div>
+  <div class="shots">
+    <img src="img/pcmmx.webp" width="1504" height="1046" alt="Beige monitor and tower with a red 200 MHz display, showing the BeOS desktop" loading="lazy">
+    <img src="img/pcmmx-netpositive.webp" width="1024" height="768" alt="The NetPositive web browser on the BeOS desktop" loading="lazy">
   </div>
 </section>
 
